@@ -33,6 +33,7 @@ A person or an automated check reviews your listing before it goes live.
 - [Verified Tools](https://www.verifiedtools.info/submit) - A person reviews every tool. Needs a logo and at least one screenshot.
 - [Launched.tools](https://launched.tools/submit) - For AI and SaaS tools people can test. Must pass an automated check and a website badge check.
 - [Launchpadly](https://launchpadly.co/pricing) - Product page with community voting. The free listing needs a website badge. Review takes 1-3 days.
+- [CodeTrendy](https://codetrendy.com/submit) - Directory where builders list and discover new startups, dev tools and online products. The free listing needs a badge on your site, waits at least 30 days before it goes live and shows as Unverified. Paid listings start at $21 and publish at once.
 
 ## Scheduled launches
 
