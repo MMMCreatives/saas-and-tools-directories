@@ -26,6 +26,7 @@ Your listing goes live as soon as you submit.
 
 A person or an automated check reviews your listing before it goes live.
 
+- [Altworthy](https://altworthy.com/submit) - Free for software outside Big Tech. Sign in by email and verify the product domain. Altworthy checks each submission before publication.
 - [Ignlab Launch](https://launch.ignlab.net/submit.html) - For SaaS and AI tools. No account needed: pass the human check and submit. Accepts a public screenshot or logo URL.
 - [SaaS Database](https://saasdatabase.com/submit-select/) - SaaS listings by category, such as CRM or developer tools. Free editorial review with no guaranteed date.
 - [FreeStartupDirectories](https://freestartupdirectories.com/submit-tool) - Profile you can edit after approval. Verify your email and write a description of 300+ characters. Review takes about 24-48 hours.
